@@ -1,0 +1,12 @@
+product_id,category,subcategory,cost_price,launch_date
+ P100 , Electronics , Phones ,183,15/12/2023
+ P101 , Office , Stationery ,33,22/09/2023
+ P102 , Electronics , Phones ,342,15/10/2024
+ P103 , Electronics , Phones ,295,10/05/2024
+ P104 , Furniture , Chairs ,184,2024-05-08
+ P105 , Office , Stationery ,96,27/10/2024
+ P106 , Electronics , Laptops ,162,2024-10-24
+ P107 , Electronics , Laptops ,304,10/09/2023
+ P108 , Office , Stationery ,269,26/02/2024
+ P109 , Furniture , Chairs ,149,2023-09-29
+ P100 , Electronics , Phones ,183,15/12/2023
